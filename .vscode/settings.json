@@ -1,0 +1,58 @@
+{
+  // Python settings
+  "python.defaultInterpreterPath": "python",
+  "python.terminal.activateEnvironment": true,
+
+  // Editor
+  "editor.formatOnSave": true,
+  "editor.tabSize": 2,
+  "editor.fontSize": 14,
+  "editor.wordWrap": "on",
+  "editor.bracketPairColorization.enabled": true,
+  "editor.minimap.enabled": false,
+
+  // File associations
+  "files.associations": {
+    "*.html": "html",
+    "*.css": "css",
+    "*.js": "javascript",
+    "*.py": "python",
+    "*.bat": "bat"
+  },
+
+  // Explorer
+  "explorer.fileNesting.enabled": true,
+  "explorer.fileNesting.patterns": {
+    "*.html": "${basename}.css, ${basename}.js",
+    "main.py": "ml_models.py, requirements.txt"
+  },
+
+  // Terminal
+  "terminal.integrated.defaultProfile.windows": "PowerShell",
+  "terminal.integrated.fontSize": 13,
+
+  // Live Server (if installed)
+  "liveServer.settings.port": 5500,
+
+  // Emmet
+  "emmet.includeLanguages": {
+    "html": "html"
+  },
+
+  // Auto save
+  "files.autoSave": "afterDelay",
+  "files.autoSaveDelay": 1000,
+
+  // Exclude noisy folders from explorer
+  "files.exclude": {
+    "**/__pycache__": true,
+    "**/*.pyc": true,
+    "**/.pytest_cache": true
+  },
+
+  // Python analysis
+  "python.analysis.typeCheckingMode": "basic",
+
+  // Extension recommendations hint
+  "extensions.ignoreRecommendations": false
+}
